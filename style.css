@@ -1,0 +1,39 @@
+body {
+  font-family: Arial;
+  background: #f2fbfd;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  max-width: 320px;
+  margin: auto;
+  box-shadow: 0 8px 16px rgba(0,0,0,.1);
+}
+
+input, textarea, select, button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #c99200;
+  color: white;
+  border: none;
+}
+
+.menu a {
+  display: block;
+  background: white;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 12px;
+  text-decoration: none;
+  color: black;
+}
+ty
